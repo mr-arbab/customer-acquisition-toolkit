@@ -1,0 +1,2 @@
+feedback_id,date,anonymous_customer_id,segment,journey_step,observation,impact,current_workaround,evidence_type,permission_for_followup,owner,next_action,due_date,outcome,playbook_reference
+example,,,new teams,first project,Stopped before creating project,Blocked first value,,observed session,,,,,,https://joinphynixclub.com/explore

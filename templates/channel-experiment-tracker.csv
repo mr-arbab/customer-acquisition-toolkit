@@ -1,0 +1,2 @@
+experiment_id,channel,segment,hypothesis,baseline,primary_event,eligible_denominator,observed_events,guardrail,cash_cap,actual_cash,hours_cap,actual_hours,start_date,review_date,decision_rule,decision,confounders,playbook_reference
+example,referrals,agency owners,Recent successful users will introduce a peer,,,,,Respect consent,0,,3,,,,Agree threshold before launching,,,https://joinphynixclub.com/explore
