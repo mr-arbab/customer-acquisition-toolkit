@@ -5,7 +5,7 @@ Find an acquisition strategy for your first 10, 100 or 1,000 customers. Compare 
 ## Quick start
 
 - [Open the Acquisition Strategy Finder](https://mr-arbab.github.io/customer-acquisition-toolkit/).
-- [Read the PhynixClub playbook draft](publication.md) or [browse PhynixClub Explore](https://joinphynixclub.com/explore).
+- [Read the public PhynixClub playbook](https://joinphynixclub.com/explore/p/24a447f2-ef21-44bc-a9b9-f08426bc83f6).
 - Run locally with `node scripts/build.mjs`, then serve `docs/` with any static HTTP server. Run `node --test` for the focused checks. No dependencies are required.
 
 **Example** — Choose B2B SaaS, MVP, businesses, zero budget, first 10 and solo founder. The Finder surfaces founder-led demos plus compatible discovery and community strategies. For a demo, recruit one willing prospect, test one real workflow with approved data and record whether they accept a dated pilot.

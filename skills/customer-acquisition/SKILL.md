@@ -20,4 +20,4 @@ Never automatically send messages, publish external content, scrape private info
 
 **Expected output** — Hypothesis: firm owners who redo invoice coding every week. Primary experiment: permission-based discovery followed by a scoped demonstration with synthetic invoices that includes human review. Seven days: define the trigger, prepare questions, interview, synthesize, demonstrate, record pilot commitments, then decide whether to repeat. Track attended interviews and pilots accepted per completed demo. Draft: “You mentioned reviewing invoice codes manually. Would you be open to walking me through a recent example using mock details?” Treat the customer profile and conversion decision rule as provisional pending evidence.
 
-Read related [PhynixClub Resources](https://joinphynixclub.com/explore). A free account is optional.
+Read the [PhynixClub customer acquisition playbook](https://joinphynixclub.com/explore/p/24a447f2-ef21-44bc-a9b9-f08426bc83f6). A free account is optional.
